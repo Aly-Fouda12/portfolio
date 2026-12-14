@@ -1,0 +1,201 @@
+body{
+    background-color:#DEF0FC;
+    margin: 0px;
+    padding: 0px;
+}
+input:not([type="checkbox"]),
+textarea{
+    all: unset;
+    box-sizing: border-box;
+    background-color: white;
+    border: 2px solid black;
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+input[type="checkbox"] {
+    /* all: revert; */
+    cursor: pointer;
+    accent-color: rgb(6, 139, 135);
+}
+input:hover,
+input:focus,
+textarea:hover,
+textarea:focus{
+    border: 2px solid rgb(6, 139, 135);
+}
+.aboutUs h2 ,
+.contactMe h2 ,
+.experience h2{
+        background-color: rgb(6, 139, 135);
+        width: fit-content;
+        padding: 10px 20px;
+        margin: 20px;
+        color: white;
+}
+
+.container {
+    margin: 0px 100px;
+    background-color: aliceblue;
+    padding: 30px;
+}
+.aboutUs{
+    h1{
+        text-align: center;
+        color: rgb(6, 139, 135);
+        font-weight: bold;
+    }
+    p{
+        text-align: center;
+        color: rgb(6, 139, 135);
+    }
+    h4{
+        background-color: rgb(6, 139, 135);
+        /* width: fit-content; */
+        padding: 5px 10px;
+        margin: 10px;
+        color: white;
+        font-size: 18px;
+    }
+}
+.contant{
+    display: flex;
+    justify-content: space-around;
+    margin: auto 50px;
+    column-gap: 50px;
+}
+.contant .img{
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+    /* justify-content: space-between; */
+    align-items: center;
+}
+
+.contant .media {
+    display: flex;
+}
+.contant .media img{
+    margin-left: 20px;
+    width: 50px
+}
+.contant .media a:hover{
+    outline: none;
+}
+.aboutUs .contant p{
+    color: black;
+    margin: 10px 20px;
+
+}
+table{
+    border: none;
+    width: 100%;
+    text-align: center;
+    border-collapse: collapse ;
+}
+table tr th,
+table tr td{
+        border: 2px solid black;
+}
+table ul li {
+    width: fit-content;
+}
+table thead{
+    background-color: rgb(5, 92, 87);
+    color: white;
+    tr th{
+        padding: 10px;
+    }
+}
+table img{
+    width: 70px;
+}
+table tfoot td{
+    padding: 7px;
+    font-weight: 700;
+}
+
+.experience h4{
+    margin: 0 0 5px;
+    text-align: center;
+}
+.contactMe > p{
+    margin-left: 20px;
+}
+
+fieldset {
+    display: flex;
+    justify-content: space-between;
+}
+
+fieldset > div {
+    width: 48%;
+}
+
+fieldset .input {
+    display: flex;
+    align-items: center;
+    margin: 10px 0;
+}
+
+fieldset .input label {
+    width: 180px;
+    flex-shrink: 0;
+}
+
+fieldset .input input {
+    width: 250px;
+    box-sizing: border-box;
+}
+
+.budget-group,
+.ServicesRequried{
+    display: flex;
+    flex-direction: column;
+    row-gap: 20px;
+}
+.budget-group > p,
+.ServicesRequried > p{
+    margin: 0;
+}
+.ServicesRequried{
+    row-gap: 12px;
+    
+}
+.budget-group .radio-item input,
+.ServicesRequried .checkbox-item input{
+    border-radius: 50%;
+    margin-right: 10px;
+    padding: 2px 8px;
+}
+.budget-group .radio-item input:focus,
+.ServicesRequried .checkbox-item input:focus{
+    background-color: rgb(33, 219, 210)
+}
+
+form button{
+    all: unset;
+    margin-top: 10px;
+    padding: 3px 8px;
+    color: white;
+    border-radius: 5px;
+    border: 1px solid black;
+    cursor: pointer;
+}
+form button[type = "submit"]{
+    background-color: rgba(0, 0, 255, 0.781);
+}
+form button[type = "submit"]:hover{
+    background-color: rgb(0, 0, 255);
+}
+form button[type = "reset"]{
+    background-color: rgba(255, 0, 0, 0.748);
+}
+form button[type = "reset"]:hover{
+    background-color: rgb(255, 0, 0);
+}
+
+
+
+
+
+
